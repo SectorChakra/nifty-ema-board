@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:17:31.673010+05:30",
+  "generated_at": "2026-12-29T02:21:08.406211+05:30",
   "definition": "NSE ranks 1-750 by full market cap = NIFTY 100 UNION NIFTY Midcap 150 UNION NIFTY Smallcap 250 UNION NIFTY Microcap 250 (== NIFTY Total Market)",
   "partition_verified": true,
   "counts": {
