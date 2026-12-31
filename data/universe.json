@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:01:02.153803+05:30",
+  "generated_at": "2026-12-31T20:00:54.148433+05:30",
   "definition": "NSE ranks 1-750 by full market cap = NIFTY 100 UNION NIFTY Midcap 150 UNION NIFTY Smallcap 250 UNION NIFTY Microcap 250 (== NIFTY Total Market)",
   "partition_verified": true,
   "counts": {
@@ -1304,6 +1304,13 @@
       "band": "Smallcap250"
     },
     {
+      "symbol": "DHOOTTRANS",
+      "yahoo": "DHOOTTRANS.NS",
+      "name": "Dhoot Transmission Ltd.",
+      "industry": "Automobile and Auto Components",
+      "band": "Smallcap250"
+    },
+    {
       "symbol": "DIACABS",
       "yahoo": "DIACABS.NS",
       "name": "Diamond Power Infrastructure Ltd.",
@@ -1990,13 +1997,6 @@
       "band": "Nifty100"
     },
     {
-      "symbol": "HEGAM",
-      "yahoo": "HEGAM.NS",
-      "name": "HEG Advanced Materials Ltd.",
-      "industry": "Capital Goods",
-      "band": "Smallcap250"
-    },
-    {
       "symbol": "HERITGFOOD",
       "yahoo": "HERITGFOOD.NS",
       "name": "Heritage Foods Ltd.",
@@ -2247,13 +2247,6 @@
       "name": "India Cements Ltd.",
       "industry": "Construction Materials",
       "band": "Smallcap250"
-    },
-    {
-      "symbol": "INDIAGLYCO",
-      "yahoo": "INDIAGLYCO.NS",
-      "name": "India Glycols Ltd.",
-      "industry": "Fast Moving Consumer Goods",
-      "band": "Microcap250"
     },
     {
       "symbol": "INDIAMART",
@@ -3121,6 +3114,13 @@
       "yahoo": "MIDHANI.NS",
       "name": "Mishra Dhatu Nigam Ltd.",
       "industry": "Capital Goods",
+      "band": "Microcap250"
+    },
+    {
+      "symbol": "MILKYMIST",
+      "yahoo": "MILKYMIST.NS",
+      "name": "Milky Mist Dairy Food Ltd.",
+      "industry": "Fast Moving Consumer Goods",
       "band": "Microcap250"
     },
     {
